@@ -1,0 +1,6 @@
+{
+  "name": "bengaluru-inference-service",
+  "description": "Standalone FastAPI inference service and scikit-learn training CLI for Bengaluru house price prediction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

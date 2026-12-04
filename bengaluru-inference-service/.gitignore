@@ -1,0 +1,30 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables & local secrets
+.env
+.env.*
+!.env.example
+
+# Local artifacts & datasets
+artifacts/
+*.joblib
+*.pkl
+*.csv
+
+# Packaging & test coverage
+build/
+dist/
+*.egg-info/
+.coverage
+htmlcov/
